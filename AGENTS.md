@@ -66,7 +66,14 @@ mvn -B -DskipTests -DskipITs -ntp
      No empty descriptions.
    - Add Javadoc for every new type declaration, method, and other member,
      with the standard exceptions (overrides, self-explanatory members, trivial `equals`/`hashCode`).
-   - Add an `@since` Javadoc tag to every new public or protected type, method, or other member, except in test code.
+   - Outside test code, add `@since <version>` to every new public or protected type or member,
+     unless an enclosing type already has an `@since` tag for the same version.
+     In that case, do not add an `@since` tag to the new type or member.
+   - Use the release version in which the type or member is first introduced.
+   - This rule includes classes, interfaces, enums, records, annotation types, nested types,
+     constructors, methods, fields, and enum constants.
+   - Outside test code, public or protected members introduced in a later release than their enclosing type
+     require their own `@since` tags.
 
 ### Prose
 
