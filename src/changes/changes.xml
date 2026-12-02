@@ -56,7 +56,7 @@ The <action> type attribute can be add, update, fix, or remove.
     The changes report outputs actions in the order they appear in this file.
      -->
     <body>
-      <release version="108" date="YYYY-MM-DD" description="This is a feature and maintenance release. Java 8 or later is required.">
+      <release version="108" date="2026-12-02" description="This is a feature and maintenance release. Java 8 or later is required.">
         <!-- FIX -->
         <action type="fix" dev="aherbert" due-to="Alex Herbert">Document the use of @{argLine} (not ${argLine}) to preserve the JaCoCo agent when a component sets the maven-surefire-plugin argLine.</action>
         <!-- ADD -->
