@@ -73,7 +73,7 @@ The <action> type attribute can be add, update, fix, or remove.
         <action type="update" dev="ggregory" due-to="Gary Gregory">Bump biz.aQute.bnd:biz.aQute.bndlib from 7.4.0 to 7.5.0 on Java 17 and up.</action>
         <action type="update" dev="ggregory" due-to="Gary Gregory">Bump org.apache.commons:commons-release-plugin from 1.9.2 to 1.10.0.</action>
         <action type="update" dev="ggregory" due-to="Gary Gregory">Bump org.codehaus.mojo:animal-sniffer-maven-plugin from 1.29 to 1.29.2.</action>
-        <action type="update" dev="ggregory" due-to="Gary Gregory">Bump org.codehaus.mojo:exec-maven-plugin from 3.6.4 to 3.7.0.</action>
+        <action type="update" dev="ggregory" due-to="Gary Gregory">Bump org.codehaus.mojo:exec-maven-plugin from 3.6.4 to 3.8.0.</action>
         <action type="update" dev="ggregory" due-to="Gary Gregory">Bump org.codehaus.mojo:taglist-maven-plugin from 3.2.3 to 3.3.0.</action>
         <action type="update" dev="ggregory" due-to="Gary Gregory">Bump org.codehaus.mojo:versions-maven-plugin from 2.24.0 to 2.25.2.</action>
         <action type="update" dev="pkarwasz" due-to="Piotr P. Karwasz">Bump com.github.spotbugs:spotbugs-maven-plugin from 4.8.6.6 to 4.8.6.8 on Java 8 to 10.</action>
