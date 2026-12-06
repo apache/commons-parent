@@ -1,4 +1,7 @@
 <!--
+  This file is maintained at https://github.com/apache/commons-parent/edit/master/.github/pull_request_template.md
+-->
+<!--
   Licensed to the Apache Software Foundation (ASF) under one
   or more contributor license agreements.  See the NOTICE file
   distributed with this work for additional information
