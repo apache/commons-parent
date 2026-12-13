@@ -61,6 +61,9 @@ The <action> type attribute can be add, update, fix, or remove.
         <!-- ADD -->
         <!-- UPDATE -->
         <action type="update" dev="ggregory" due-to="Gary Gregory">Bump org.codehaus.mojo:versions-maven-plugin from 2.25.3 to 2.26.0.</action>
+        <action type="update" dev="ggregory" due-to="Gary Gregory">Bump maven-failsafe-plugin from 3.6.1 to 3.7.0.</action>
+        <action type="update" dev="ggregory" due-to="Gary Gregory">Bump maven-surefire-plugin from 3.6.1 to 3.7.0.</action>
+        <action type="update" dev="ggregory" due-to="Gary Gregory">Bump maven-surefire-report-plugin from 3.6.1 to 3.7.0.</action>
       </release>
       <release version="108" date="2026-12-02" description="This is a feature and maintenance release. Java 8 or later is required.">
         <!-- FIX -->
