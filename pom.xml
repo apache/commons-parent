@@ -112,7 +112,7 @@
     <commons.compiler.javadoc />
     <version.maven-source-plugin>3.4.0</version.maven-source-plugin>
     <!-- Plugin versions (allow the same values in reporting and build sections and make overrides easier) -->
-    <commons.animal-sniffer.version>1.29.2</commons.animal-sniffer.version>
+    <commons.animal-sniffer.version>1.30.0</commons.animal-sniffer.version>
     <!-- Almost all signatures use version 1.0. Allow an override just in case. -->
     <commons.animal-sniffer.signature.version>1.0</commons.animal-sniffer.signature.version>
     <commons.assembly-plugin.version>3.8.0</commons.assembly-plugin.version>
