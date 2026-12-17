@@ -127,7 +127,7 @@
     <commons.failsafe.version>3.7.0</commons.failsafe.version>
     <commons.felix.version>6.2.0</commons.felix.version>
     <commons.jacoco.version>0.8.16</commons.jacoco.version>
-    <commons.japicmp.version>0.28.0</commons.japicmp.version>
+    <commons.japicmp.version>1.0.0</commons.japicmp.version>
     <commons.jar-plugin.version>3.5.1</commons.jar-plugin.version>
     <commons.javadoc.version>3.12.0</commons.javadoc.version>
     <commons.invoker.version>3.10.1</commons.invoker.version>
