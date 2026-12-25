@@ -1168,8 +1168,17 @@
             <reports>
               <!-- Forking causes errors in multi-module builds. -->
               <report>jxr-no-fork</report>
+            </reports>
+          </reportSet>
+          <reportSet>
+            <id>test-xref</id>
+            <reports>
               <report>test-jxr-no-fork</report>
             </reports>
+            <configuration>
+              <!-- Components that generate test Javadoc can set linkJavadoc to true in the test-xref report set. -->
+              <linkJavadoc>false</linkJavadoc>
+            </configuration>
           </reportSet>
         </reportSets>
       </plugin>

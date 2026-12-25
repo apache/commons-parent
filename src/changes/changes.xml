@@ -58,6 +58,7 @@ The <action> type attribute can be add, update, fix, or remove.
     <body>
       <release version="109" date="YYYY-MM-DD" description="This is a feature and maintenance release. Java 8 or later is required.">
         <!-- FIX -->
+        <action type="fix">Disable Javadoc links in the JXR test source report by default because the site omits test Javadoc, see https://github.com/apache/maven-jxr/issues/414</action>
         <!-- ADD -->
         <!-- UPDATE -->
         <action type="update" dev="ggregory" due-to="Gary Gregory">Bump org.codehaus.mojo:versions-maven-plugin from 2.25.3 to 2.26.0.</action>
