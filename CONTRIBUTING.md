@@ -29,10 +29,13 @@
  |                                                                      |
  | 2) Set the following properties in the component's POM:              |
  |    - commons.jira.id  (required, alphabetic, uppercase)              |
+ |    - commons.componentid (required, lowercase, e.g., build-plugin)   |
+ |    - commons.main.branch (optional, defaults to "master")            |
  |                                                                      |
  | 3) Example Properties                                                |
  |                                                                      |
  |  <properties>                                                        |
+ |    <commons.componentid>math</commons.componentid>                   |
  |    <commons.jira.id>MATH</commons.jira.id>                           |
  |  </properties>                                                       |
  |                                                                      |
