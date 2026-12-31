@@ -456,7 +456,7 @@
             <additionalOptions>${commons.javadoc.options}</additionalOptions>
             <!-- &#160; is a nonbreaking space. -->
             <bottom>
-              Copyright © {inceptionYear}-{currentYear} {organizationName}. All rights reserved.&lt;/br&gt;
+              Copyright © {inceptionYear}-{currentYear} {organizationName}. All rights reserved.&lt;br/&gt;
               &lt;a href="${project.url}">${project.name}&lt;/a&gt; |&#160;
               &lt;a href="${project.issueManagement.url}">Issue management&lt;/a&gt; |&#160;
               &lt;a href="${project.scm.url}">Source repository&lt;/a&gt;
